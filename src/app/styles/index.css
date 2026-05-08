@@ -1,0 +1,86 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap");
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-brand: #7c7fff;
+  --spacing-sidebar: 16rem;
+}
+
+:root {
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+  color: #191c1d;
+  background: #eef4ff;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.material-symbols-outlined {
+  font-family: "Material Symbols Outlined";
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-feature-settings: "liga";
+  -webkit-font-smoothing: antialiased;
+  font-variation-settings:
+    "FILL" 0,
+    "wght" 400,
+    "GRAD" 0,
+    "opsz" 24;
+}
+
+.app-shadow {
+  box-shadow: 0 18px 45px rgb(30 64 175 / 0.08);
+}
+
+.dark .app-shadow {
+  box-shadow: 0 4px 20px rgb(0 0 0 / 0.2);
+}
+
+.app-background {
+  background:
+    radial-gradient(circle at top left, rgb(219 234 254 / 0.75), transparent 34rem),
+    linear-gradient(135deg, #f7fbff 0%, #eef5ff 45%, #f5f3ff 100%);
+}
+
+.dark .app-background {
+  background:
+    radial-gradient(circle at top left, rgb(30 64 175 / 0.28), transparent 34rem),
+    linear-gradient(135deg, #020617 0%, #0f172a 50%, #111827 100%);
+}
+
+.app-surface {
+  border: 1px solid rgb(226 232 240 / 0.82);
+  background: rgb(255 255 255 / 0.78);
+  box-shadow: 0 18px 45px rgb(30 64 175 / 0.08);
+  backdrop-filter: blur(18px);
+}
+
+.dark .app-surface {
+  border-color: rgb(51 65 85 / 0.74);
+  background: rgb(15 23 42 / 0.72);
+  box-shadow: 0 18px 45px rgb(0 0 0 / 0.28);
+}
+
+.app-subtle-border {
+  border-color: rgb(203 213 225 / 0.7);
+}
